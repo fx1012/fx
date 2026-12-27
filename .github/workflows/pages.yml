@@ -26,6 +26,8 @@ jobs:
       - run: npm ci
       - uses: actions/configure-pages@v5
         id: pages
+        with:
+          enablement: true
       - name: Build static site
         run: bash scripts/build-static.sh
         env:
