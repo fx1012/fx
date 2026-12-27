@@ -1,0 +1,6 @@
+work/
+miniprogram/
+outputs/
+*.zip
+.env*
+!.env.example
